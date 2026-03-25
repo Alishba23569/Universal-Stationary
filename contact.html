@@ -1,0 +1,474 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Universal Stationary | Contact Us</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="icon" type="image/png" href="Assets/Images/universal__2_-removebg-preview.png">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+
+  <style>
+    /* ── Validation error messages ── */
+    .field-error {
+      display: none;
+      font-size: 0.78rem;
+      color: #dc3545;
+      margin-top: 4px;
+      font-family: 'Poppins', sans-serif;
+      font-weight: 500;
+      align-items: center;
+      gap: 5px;
+    }
+
+    .field-error.visible {
+      display: flex;
+    }
+
+    .field-error i {
+      font-size: 0.72rem;
+      flex-shrink: 0;
+    }
+
+    /* Red border on invalid field */
+    .form-control.is-invalid-custom {
+      border-color: #dc3545 !important;
+      box-shadow: 0 0 0 3px rgba(220, 53, 69, 0.12) !important;
+    }
+
+    /* Green border on valid field */
+    .form-control.is-valid-custom {
+      border-color: #28a745 !important;
+      box-shadow: 0 0 0 3px rgba(40, 167, 69, 0.10) !important;
+    }
+
+    /* ── Success banner ── */
+    #success-banner {
+      display: none;
+      background: linear-gradient(135deg, #d4edda, #c3e6cb);
+      border: 1px solid #28a745;
+      border-radius: 10px;
+      padding: 14px 18px;
+      margin-top: 18px;
+      font-family: 'Poppins', sans-serif;
+      font-size: 0.88rem;
+      color: #155724;
+      font-weight: 600;
+      align-items: center;
+      gap: 10px;
+    }
+
+    #success-banner.visible {
+      display: flex;
+    }
+
+    #success-banner i {
+      font-size: 1.1rem;
+      color: #28a745;
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- NAVBAR STARTS HERE -->
+  <nav class="navbar navbar-expand-lg sticky-top">
+    <div class="container">
+      <a class="navbar-brand fw-bold" href="index.html">
+        <img src="Assets/Images/universal__2_-removebg-preview.png" alt="Universal Stationery Logo"
+          style="height: 50px; width: auto;">
+        Universal Stationary
+      </a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="mainNav">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link active" href="index.html">Home</a></li>
+          <li class="nav-item"><a class="nav-link active" href="aboutus.html">About Us</a></li>
+          <li class="nav-item dropdown">
+            <a class="nav-link dropdown-toggle me-4" href="categories.html" role="button" data-bs-toggle="dropdown"
+              aria-expanded="false">Categories</a>
+            <ul class="dropdown-menu">
+              <li><a class="dropdown-item" href="categories.html#art-supplies">Art Supplies</a></li>
+              <li><a class="dropdown-item" href="categories.html#office-supplies">Office Supplies</a></li>
+              <li><a class="dropdown-item" href="categories.html#school-supplies">School Supplies</a></li>
+              <li><a class="dropdown-item" href="categories.html#colorful-pencils">Colorful Pencils</a></li>
+              <li><a class="dropdown-item" href="categories.html#notebooks">Notebooks</a></li>
+              <li><a class="dropdown-item" href="categories.html#gel-pens">Gel Pens</a></li>
+            </ul>
+          </li>
+          <li class="nav-item dropdown">
+            <a class="nav-link dropdown-toggle me-4" href="brands.html" role="button" data-bs-toggle="dropdown"
+              aria-expanded="false">Brands</a>
+            <ul class="dropdown-menu">
+              <li><a class="dropdown-item" href="dollar.html">Dollar</a></li>
+              <li><a class="dropdown-item" href="piano.html">Piano</a></li>
+              <li><a class="dropdown-item" href="mercury.html">Mercury</a></li>
+            </ul>
+          </li>
+          <li class="nav-item"><a class="nav-link active" href="compare.html">Compare</a></li>
+          <li class="nav-item"><a class="nav-link active" href="contact.html">Contact Us</a></li>
+          <li class="nav-item"><a class="nav-link active" href="feedback.html">Feedback</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+  <!-- NAVBAR ENDS HERE -->
+
+  <main>
+    <section class="contact-hero">
+      <div class="container">
+        <div class="row align-items-center g-4">
+          <div class="col-lg-6">
+            <div class="eyebrow">Contact</div>
+            <h1 class="section-title">Let us help you find the perfect tools.</h1>
+            <p class="lead">
+              Visit our studio, send us a message, or reach out directly to our support team.
+              We respond quickly and keep the details simple.
+            </p>
+          </div>
+          <div class="col-lg-6">
+            <div class="contact-card">
+              <div class="contact-item">
+                <i class="fa-solid fa-location-dot"></i>
+                <div>
+                  <h6 class="mb-1">Studio Address</h6>
+                  <p class="mb-0 text-muted">B-24, Clifton Block 5, Karachi, Pakistan</p>
+                </div>
+              </div>
+              <div class="contact-item">
+                <i class="fa-solid fa-phone"></i>
+                <div>
+                  <h6 class="mb-1">Call Us</h6>
+                  <p class="mb-0 text-muted">+92 300 123 4567</p>
+                </div>
+              </div>
+              <div class="contact-item">
+                <i class="fa-solid fa-envelope"></i>
+                <div>
+                  <h6 class="mb-1">Email</h6>
+                  <p class="mb-0 text-muted">support@universalstationary.com</p>
+                  <p class="mb-0 text-muted">sales@universalstationary.com</p>
+                </div>
+              </div>
+              <div class="contact-item">
+                <i class="fa-solid fa-clock"></i>
+                <div>
+                  <h6 class="mb-1">Hours</h6>
+                  <p class="mb-0 text-muted">Mon - Sat: 10:00 AM - 8:00 PM</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="contact-section">
+      <div class="container">
+        <div class="row g-4">
+
+          <!-- ───── CONTACT FORM ───── -->
+          <div class="col-lg-6">
+            <div class="section-kicker">Send a Message</div>
+            <h2 class="section-title">We will get back within 24 hours.</h2>
+
+            <form class="contact-form" id="contactForm" novalidate>
+              <div class="row g-3">
+
+                <!-- First Name -->
+                <div class="col-md-6">
+                  <label class="form-label">First Name</label>
+                  <input type="text" id="firstName" class="form-control" placeholder="Ayesha" autocomplete="off">
+                  <span class="field-error" id="firstNameError">
+                    <i class="fa-solid fa-circle-exclamation"></i>
+                    <span id="firstNameMsg">First name is required.</span>
+                  </span>
+                </div>
+
+                <!-- Last Name -->
+                <div class="col-md-6">
+                  <label class="form-label">Last Name</label>
+                  <input type="text" id="lastName" class="form-control" placeholder="Khan" autocomplete="off">
+                  <span class="field-error" id="lastNameError">
+                    <i class="fa-solid fa-circle-exclamation"></i>
+                    <span id="lastNameMsg">Last name is required.</span>
+                  </span>
+                </div>
+
+                <!-- Email -->
+                <div class="col-md-12">
+                  <label class="form-label">Email</label>
+                  <input type="email" id="emailField" class="form-control" placeholder="you@email.com" autocomplete="off">
+                  <span class="field-error" id="emailError">
+                    <i class="fa-solid fa-circle-exclamation"></i>
+                    <span id="emailMsg">Email is required.</span>
+                  </span>
+                </div>
+
+                <!-- Message -->
+                <div class="col-md-12">
+                  <label class="form-label">Message</label>
+                  <textarea id="messageField" class="form-control" rows="4"
+                    placeholder="Tell us what you need."></textarea>
+                  <span class="field-error" id="messageError">
+                    <i class="fa-solid fa-circle-exclamation"></i>
+                    Message cannot be empty.
+                  </span>
+                </div>
+
+                <!-- Submit -->
+                <div class="col-12">
+                  <button type="submit" class="btn btn-premium">Send Message</button>
+                </div>
+
+                <!-- Success Banner -->
+                <div class="col-12">
+                  <div id="success-banner">
+                    <i class="fa-solid fa-circle-check"></i>
+                    Your message has been sent successfully! We'll get back to you within 24 hours.
+                  </div>
+                </div>
+
+              </div>
+            </form>
+          </div>
+          <!-- ───── END CONTACT FORM ───── -->
+
+          <!-- MAP -->
+          <div class="col-lg-6">
+            <div class="section-kicker">Visit Us</div>
+            <h2 class="section-title">Find us on the map.</h2>
+            <div id="leaflet-map" class="map-frame"></div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="container">
+      <div class="row">
+        <div class="col-md-4 mb-4">
+          <h4 class="footer-title">Universal Stationary</h4>
+          <p class="footer-about">
+            Universal Stationary is your trusted destination for premium art supplies,
+            office essentials, notebooks, and creative tools. We deliver quality products
+            to inspire your creativity and productivity.
+          </p>
+        </div>
+        <div class="col-md-4 mb-4">
+          <h5 class="footer-title">Quick Access</h5>
+          <a href="index.html" class="footer-link">Home</a>
+          <a href="aboutus.html" class="footer-link">About Us</a>
+          <a href="categories.html" class="footer-link">Categories</a>
+          <a href="brands.html" class="footer-link">Brands</a>
+          <a href="compare.html" class="footer-link">Compare</a>
+          <a href="contact.html" class="footer-link">Contact Us</a>
+          <a href="feedback.html" class="footer-link">Feedback</a>
+        </div>
+        <div class="col-md-4 mb-4">
+          <h5 class="footer-title">Follow Us</h5>
+          <div class="social-icons">
+            <a href="#"><i class="fab fa-instagram"></i></a>
+            <a href="#"><i class="fab fa-linkedin-in"></i></a>
+            <a href="#"><i class="fab fa-facebook-f"></i></a>
+          </div>
+          <p class="mt-3 text-secondary small">Stay connected with us on social media for updates and offers.</p>
+        </div>
+      </div>
+      <div class="text-center footer-bottom">
+        &copy; 2026 Universal Stationary. All Rights Reserved.
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+  <script>
+    /* ══════════════════════════════════════════
+       LEAFLET MAP
+    ══════════════════════════════════════════ */
+    const map = L.map('leaflet-map').setView([0, 0], 13);
+
+    L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png', {
+      attribution: '&copy; OpenStreetMap contributors'
+    }).addTo(map);
+
+    if (navigator.geolocation) {
+      navigator.geolocation.getCurrentPosition(
+        function (position) {
+          const lat = position.coords.latitude;
+          const lng = position.coords.longitude;
+          map.setView([lat, lng], 15);
+          L.marker([lat, lng]).addTo(map)
+            .bindPopup("Your Current Location")
+            .openPopup();
+        },
+        function () {
+          // Fallback to Karachi store location silently
+          map.setView([24.8138, 67.0287], 15);
+          L.marker([24.8138, 67.0287]).addTo(map)
+            .bindPopup("Universal Stationary — B-24, Clifton Block 5, Karachi")
+            .openPopup();
+        }
+      );
+    } else {
+      map.setView([24.8138, 67.0287], 15);
+      L.marker([24.8138, 67.0287]).addTo(map)
+        .bindPopup("Universal Stationary — B-24, Clifton Block 5, Karachi")
+        .openPopup();
+    }
+
+
+    /* ══════════════════════════════════════════
+       FORM VALIDATION
+    ══════════════════════════════════════════ */
+    document.addEventListener("DOMContentLoaded", function () {
+
+      const form         = document.getElementById("contactForm");
+      const firstName    = document.getElementById("firstName");
+      const lastName     = document.getElementById("lastName");
+      const emailField   = document.getElementById("emailField");
+      const messageField = document.getElementById("messageField");
+      const successBanner = document.getElementById("success-banner");
+
+      /* ── Helpers ── */
+      const LETTERS_ONLY = /^[a-zA-Z]+$/;
+      const EMAIL_REGEX   = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+
+      function showError(inputEl, errorEl, msgEl, message) {
+        inputEl.classList.add("is-invalid-custom");
+        inputEl.classList.remove("is-valid-custom");
+        errorEl.classList.add("visible");
+        if (msgEl) msgEl.textContent = message;
+      }
+
+      function clearError(inputEl, errorEl) {
+        inputEl.classList.remove("is-invalid-custom");
+        inputEl.classList.add("is-valid-custom");
+        errorEl.classList.remove("visible");
+      }
+
+      function resetField(inputEl, errorEl) {
+        inputEl.classList.remove("is-invalid-custom", "is-valid-custom");
+        errorEl.classList.remove("visible");
+      }
+
+      /* ── Block numbers & symbols live on name fields ── */
+      function enforceLettersOnly(e) {
+        // Replace anything that's not a letter or space
+        this.value = this.value.replace(/[^a-zA-Z\s]/g, "");
+      }
+
+      firstName.addEventListener("input", enforceLettersOnly);
+      lastName.addEventListener("input",  enforceLettersOnly);
+
+      /* ── Live clearing of errors once user starts typing ── */
+      firstName.addEventListener("input", function () {
+        if (this.value.trim()) clearError(firstName, document.getElementById("firstNameError"));
+      });
+      lastName.addEventListener("input", function () {
+        if (this.value.trim()) clearError(lastName, document.getElementById("lastNameError"));
+      });
+      emailField.addEventListener("input", function () {
+        if (EMAIL_REGEX.test(this.value.trim())) clearError(emailField, document.getElementById("emailError"));
+      });
+      messageField.addEventListener("input", function () {
+        if (this.value.trim()) clearError(messageField, document.getElementById("messageError"));
+      });
+
+      /* ── Validate a single name field ── */
+      function validateName(inputEl, errorEl, msgEl, label) {
+        const val = inputEl.value.trim();
+        if (!val) {
+          showError(inputEl, errorEl, msgEl, `${label} is required.`);
+          return false;
+        }
+        if (!LETTERS_ONLY.test(val)) {
+          showError(inputEl, errorEl, msgEl, `${label} must contain letters only — no numbers or symbols.`);
+          return false;
+        }
+        if (val.length < 2) {
+          showError(inputEl, errorEl, msgEl, `${label} must be at least 2 characters.`);
+          return false;
+        }
+        clearError(inputEl, errorEl);
+        return true;
+      }
+
+      /* ── Validate email ── */
+      function validateEmail() {
+        const val = emailField.value.trim();
+        const errorEl = document.getElementById("emailError");
+        const msgEl   = document.getElementById("emailMsg");
+        if (!val) {
+          showError(emailField, errorEl, msgEl, "Email address is required.");
+          return false;
+        }
+        if (!EMAIL_REGEX.test(val)) {
+          showError(emailField, errorEl, msgEl, "Please enter a valid email address (e.g. you@email.com).");
+          return false;
+        }
+        clearError(emailField, errorEl);
+        return true;
+      }
+
+      /* ── Validate message ── */
+      function validateMessage() {
+        const val = messageField.value.trim();
+        const errorEl = document.getElementById("messageError");
+        if (!val) {
+          showError(messageField, errorEl, null, "");
+          return false;
+        }
+        if (val.length < 10) {
+          showError(messageField, errorEl, null, "");
+          errorEl.querySelector("span") && (errorEl.querySelector("span:last-child").textContent = "Message must be at least 10 characters.");
+          errorEl.classList.add("visible");
+          messageField.classList.add("is-invalid-custom");
+          messageField.classList.remove("is-valid-custom");
+          return false;
+        }
+        clearError(messageField, errorEl);
+        return true;
+      }
+
+      /* ── Form submit ── */
+      form.addEventListener("submit", function (e) {
+        e.preventDefault();
+        successBanner.classList.remove("visible");
+
+        const v1 = validateName(firstName,  document.getElementById("firstNameError"), document.getElementById("firstNameMsg"), "First name");
+        const v2 = validateName(lastName,   document.getElementById("lastNameError"),  document.getElementById("lastNameMsg"),  "Last name");
+        const v3 = validateEmail();
+        const v4 = validateMessage();
+
+        // Only proceed if ALL fields are valid
+        if (v1 && v2 && v3 && v4) {
+          successBanner.classList.add("visible");
+          form.reset();
+          // Remove green borders after reset
+          [firstName, lastName, emailField, messageField].forEach(el => {
+            el.classList.remove("is-valid-custom", "is-invalid-custom");
+          });
+          // Auto-hide after 5 seconds
+          setTimeout(() => successBanner.classList.remove("visible"), 5000);
+        }
+      });
+
+    });
+  </script>
+
+</body>
+</html>

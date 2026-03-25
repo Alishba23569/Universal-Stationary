@@ -1,0 +1,379 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Universal Stationary | Feedback</title>
+
+<link rel="icon" type="image/png" href="Assets/Images/universal__2_-removebg-preview.png">
+
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+<link rel="stylesheet" href="style.css">
+<style>
+
+
+/* Feedback Section */
+
+.feedback-section{
+padding:60px 0;
+}
+
+.feedback-form-wrapper{
+background:white;
+padding:40px;
+border-radius:10px;
+box-shadow:0 5px 20px rgba(0,0,0,0.08);
+max-width:600px;
+margin:auto;
+}
+
+.feedback-form input,
+.feedback-form textarea{
+width:100%;
+padding:12px;
+margin-bottom:15px;
+border-radius:6px;
+border:1px solid #ccc;
+outline:none;
+}
+
+.feedback-form button{
+width:100%;
+background:#edc6ae;
+color:white;
+border:none;
+padding:12px;
+border-radius:6px;
+font-weight:600;
+}
+
+.feedback-form button:hover{
+background:#084298;
+}
+
+.error{
+color:red;
+font-size:13px;
+display:block;
+margin-bottom:10px;
+}
+
+.feedback-cards{
+margin-top:60px;
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:20px;
+}
+
+.feedback-card{
+background:white;
+padding:25px;
+border-radius:10px;
+box-shadow:0 3px 15px rgba(0,0,0,0.08);
+}
+
+footer{
+margin-top:60px;
+background:#111;
+color:white;
+padding:40px 0;
+}
+
+.footer-title{
+font-weight:600;
+margin-bottom:15px;
+}
+
+.footer-link{
+display:block;
+color:#ccc;
+text-decoration:none;
+margin-bottom:6px;
+}
+
+.footer-link:hover{
+color:white;
+}
+
+.social-icons a{
+color:white;
+margin-right:10px;
+font-size:18px;
+}
+
+.footer-bottom{
+margin-top:20px;
+border-top:1px solid #333;
+padding-top:10px;
+color:#aaa;
+}
+
+</style>
+
+</head>
+
+<body>
+
+
+<!-- NAVBAR -->
+<nav class="navbar navbar-expand-lg sticky-top">
+  <div class="container">
+    <a class="navbar-brand fw-bold" href="index.html">
+      <img src="Assets/Images/universal__2_-removebg-preview.png" alt="Universal Stationery Logo"
+        style="height: 50px; width: auto;">
+      Universal Stationary
+    </a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="mainNav">
+      <ul class="navbar-nav ms-auto">
+        <li class="nav-item"><a class="nav-link active" href="index.html">Home</a></li>
+        <li class="nav-item"><a class="nav-link active" href="aboutus.html">About Us</a></li>
+        <li class="nav-item dropdown">
+          <a class="nav-link dropdown-toggle me-4" href="categories.html" role="button" data-bs-toggle="dropdown"
+            aria-expanded="false">Categories</a>
+          <ul class="dropdown-menu">
+            <li><a class="dropdown-item" href="categories.html#art-supplies">Art Supplies</a></li>
+            <li><a class="dropdown-item" href="categories.html#office-supplies">Office Supplies</a></li>
+            <li><a class="dropdown-item" href="categories.html#school-supplies">School Supplies</a></li>
+            <li><a class="dropdown-item" href="categories.html#colorful-pencils">Colorful Pencils</a></li>
+            <li><a class="dropdown-item" href="categories.html#notebooks">Notebooks</a></li>
+            <li><a class="dropdown-item" href="categories.html#gel-pens">Gel Pens</a></li>
+          </ul>
+        </li>
+        <li class="nav-item dropdown">
+          <a class="nav-link dropdown-toggle me-4" href="brands.html" role="button" data-bs-toggle="dropdown"
+            aria-expanded="false">Brands</a>
+          <ul class="dropdown-menu">
+            <li><a class="dropdown-item" href="dollar.html">Dollar</a></li>
+            <li><a class="dropdown-item" href="piano.html">Piano</a></li>
+            <li><a class="dropdown-item" href="mercury.html">Mercury</a></li>
+          </ul>
+        </li>
+        <li class="nav-item"><a class="nav-link active" href="compare.html">Compare</a></li>
+        <li class="nav-item"><a class="nav-link active" href="contact.html">Contact Us</a></li>
+        <li class="nav-item"><a class="nav-link active" href="feedback.html">Feedback</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+
+<!-- FEEDBACK SECTION -->
+
+<section class="feedback-section">
+
+<div class="container">
+
+<div class="feedback-form-wrapper">
+
+<h3 class="text-center mb-4">Leave Your Feedback</h3>
+
+<form id="feedbackForm" class="feedback-form">
+
+<input type="text" id="nameField" placeholder="Your Name">
+<span class="error" id="nameError"></span>
+
+<input type="email" id="emailField" placeholder="Your Email">
+<span class="error" id="emailError"></span>
+
+<textarea id="messageField" rows="5" placeholder="Your Feedback"></textarea>
+<span class="error" id="messageError"></span>
+
+<button type="submit">Submit Feedback</button>
+
+</form>
+
+</div>
+
+
+<h2 class="text-center mt-5 mb-4">What Our Customers Say</h2>
+
+<div class="feedback-cards">
+
+<div class="feedback-card">
+<p>"Amazing stationery! The quality is top-notch."</p>
+<h6>— Sarah Khan</h6>
+</div>
+
+<div class="feedback-card">
+<p>"The art supplies are perfect for my painting classes."</p>
+<h6>— Ali Raza</h6>
+</div>
+
+<div class="feedback-card">
+<p>"Excellent customer service and premium products."</p>
+<h6>— Maria Ahmed</h6>
+</div>
+
+</div>
+
+</div>
+</section>
+
+
+<!-- FOOTER -->
+
+<footer>
+
+<div class="container">
+
+<div class="row">
+
+<div class="col-md-4">
+<h4 class="footer-title">Universal Stationary</h4>
+<p>Universal Stationery is your trusted destination for premium art supplies, office essentials, notebooks and creative tools.</p>
+</div>
+
+<div class="col-md-4">
+<h5 class="footer-title">Quick Links</h5>
+
+<a href="#" class="footer-link">Home</a>
+<a href="#" class="footer-link">About</a>
+<a href="#" class="footer-link">Categories</a>
+<a href="#" class="footer-link">Brands</a>
+<a href="#" class="footer-link">Contact</a>
+
+</div>
+
+<div class="col-md-4">
+<h5 class="footer-title">Follow Us</h5>
+
+<div class="social-icons">
+<a href="#"><i class="fab fa-instagram"></i></a>
+<a href="#"><i class="fab fa-facebook"></i></a>
+<a href="#"><i class="fab fa-linkedin"></i></a>
+</div>
+
+</div>
+
+</div>
+
+<div class="text-center footer-bottom">
+© 2026 Universal Stationary. All Rights Reserved.
+</div>
+
+</div>
+
+</footer>
+
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+
+<script>
+
+/* FORM VALIDATION */
+
+document.addEventListener("DOMContentLoaded",function(){
+
+const form=document.getElementById("feedbackForm")
+
+const nameField=document.getElementById("nameField")
+const emailField=document.getElementById("emailField")
+const messageField=document.getElementById("messageField")
+
+const nameError=document.getElementById("nameError")
+const emailError=document.getElementById("emailError")
+const messageError=document.getElementById("messageError")
+
+const LETTERS_ONLY=/^[a-zA-Z\s]+$/
+const EMAIL_REGEX=/^[^\s@]+@[^\s@]+\.[^\s@]+$/
+
+
+function validateName(){
+
+const name=nameField.value.trim()
+
+if(name===""){
+nameError.textContent="Name is required"
+return false
+}
+
+if(!LETTERS_ONLY.test(name)){
+nameError.textContent="Name must contain letters only"
+return false
+}
+
+if(name.length<2){
+nameError.textContent="Name must be at least 2 characters"
+return false
+}
+
+nameError.textContent=""
+return true
+
+}
+
+
+function validateEmail(){
+
+const email=emailField.value.trim()
+
+if(email===""){
+emailError.textContent="Email is required"
+return false
+}
+
+if(!EMAIL_REGEX.test(email)){
+emailError.textContent="Enter a valid email address"
+return false
+}
+
+emailError.textContent=""
+return true
+
+}
+
+
+function validateMessage(){
+
+const message=messageField.value.trim()
+
+if(message===""){
+messageError.textContent="Feedback cannot be empty"
+return false
+}
+
+if(message.length<10){
+messageError.textContent="Feedback must be at least 10 characters"
+return false
+}
+
+messageError.textContent=""
+return true
+
+}
+
+
+form.addEventListener("submit",function(e){
+
+e.preventDefault()
+
+const v1=validateName()
+const v2=validateEmail()
+const v3=validateMessage()
+
+if(v1 && v2 && v3){
+
+alert("Thank you for your feedback!")
+
+form.reset()
+
+}
+
+})
+
+})
+
+</script>
+
+</body>
+</html>
